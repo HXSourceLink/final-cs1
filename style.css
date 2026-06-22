@@ -1,0 +1,184 @@
+/* Base Resets */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    color: #111111;
+    width: 100%;
+    padding: 20px; /* Adds a slight buffer so content doesn't hard-press against the screen edges */
+}
+
+/* Outer Layout Container - Now spans 100% width */
+.site-container {
+    width: 100%;
+    border-left: 2px solid #111111;
+    border-right: 2px solid #111111;
+    padding: 0 40px; /* Generous side padding for a clean full-width look */
+}
+
+/* Header & Nav */
+header {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.logo {
+    font-size: 2.5rem;
+    font-weight: 500;
+    text-underline-offset: 4px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    border-top: 2px solid #111111;
+    border-bottom: 2px solid #111111;
+    padding: 12px 0;
+    margin-bottom: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #111111;
+    font-size: 1.2rem;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+/* Intro Box Section */
+.intro-section {
+    margin-bottom: 30px;
+}
+
+.intro-box {
+    border: 2px solid #111111;
+    padding: 80px 20px; /* Slightly taller to match the wider screen scale */
+    text-align: center;
+    background-color: #fafafa;
+    width: 100%;
+}
+
+.intro-box h2 {
+    font-weight: 400;
+    color: #444444;
+    font-size: 1.8rem;
+}
+
+/* Projects Section */
+.projects-section {
+    text-align: center;
+    border-bottom: 2px solid #111111;
+    padding-bottom: 35px;
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    border: 2px solid #111111;
+    padding: 50px 10px; /* Taller boxes to look balanced across a wide screen */
+    background-color: #ffffff;
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+
+/* Bio Section */
+.bio-section {
+    text-align: center;
+    border-bottom: 2px solid #111111;
+    padding-bottom: 40px;
+    margin-bottom: 30px;
+}
+
+.bio-title {
+    font-size: 3.5rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.bio-text-lines p {
+    width: 100%;
+    margin-bottom: 15px;
+    text-align: center;
+    line-height: 1.7;
+    color: #333333;
+    font-size: 1.1rem;
+}
+
+/* Footer & Socials Section */
+footer {
+    display: flex;
+    justify-content: flex-end;
+    padding-bottom: 20px;
+}
+
+.socials-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 250px;
+}
+
+.socials-title {
+    font-size: 1.5rem;
+    width: 100%;
+    text-align: center;
+    border-bottom: 2px solid #111111;
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 16px;
+}
+
+.circle-icon {
+    width: 28px;
+    height: 28px;
+    border: 2px solid #111111;
+    border-radius: 50%;
+    background-color: #ffffff;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.circle-icon:hover {
+    background-color: #111111;
+}
+
+/* Responsive adjustments for mobile screens */
+@media (max-width: 768px) {
+    .projects-grid {
+        grid-template-columns: 1fr; /* Stacks projects vertically on small screens */
+    }
+    
+    .site-container {
+        padding: 0 15px;
+    }
+    
+    body {
+        padding: 10px;
+    }
+}
